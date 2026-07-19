@@ -60,9 +60,8 @@ export default function Hero() {
 
   const roles = [
     ".NET Backend Developer",
-    "C# & ASP.NET Core Expert",
-    "RESTful API Architect",
-    "Clean Code Enthusiast",
+    "Software Developer",
+    "Computer Science Graduate",
   ];
 
   useEffect(() => {
@@ -295,10 +294,10 @@ export default function Hero() {
             </div>
 
             {/* Floating badges */}
-            <FloatingBadge icon={<Code2 className="w-3.5 h-3.5 text-accent-blue mr-1" />}  label="C# / .NET"    delay={0.8} top="-10%" left="50%" />
+            <FloatingBadge icon={<Code2 className="w-3.5 h-3.5 text-accent-blue mr-1" />}  label="Software Dev"    delay={0.8} top="-10%" left="50%" />
             <FloatingBadge icon={<Database className="w-3.5 h-3.5 text-accent-cyan mr-1" />} label="SQL Server"  delay={1.0} top="35%"  right="-18%" />
             <FloatingBadge icon={<Globe className="w-3.5 h-3.5 text-accent-purple mr-1" />}  label="REST API"    delay={1.2} bottom="5%" right="-12%" />
-            <FloatingBadge icon={<Cpu className="w-3.5 h-3.5 text-accent-magenta mr-1" />}   label="ASP.NET Core" delay={1.4} bottom="12%" left="-18%" />
+            <FloatingBadge icon={<Cpu className="w-3.5 h-3.5 text-accent-magenta mr-1" />}   label="C# / .NET" delay={1.4} bottom="12%" left="-18%" />
 
             {/* Dot accents */}
             <motion.div animate={{ scale:[1,1.3,1] }} transition={{ duration:2, repeat:Infinity }}
