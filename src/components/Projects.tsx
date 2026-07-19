@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { FolderGit2, ExternalLink, Library, ShieldCheck, ShoppingCart, Radio, BrainCircuit } from "lucide-react";
+import { FolderGit2, ExternalLink, Library, ShieldCheck, ShoppingCart, Radio, BrainCircuit, Car, MessageSquareCode, ClipboardList, CalendarClock, Ticket } from "lucide-react";
 import { GithubIcon } from "@/components/SocialIcons";
 import { portfolioData, Project } from "@/data/portfolio";
 
@@ -29,6 +29,41 @@ export default function Projects() {
         icon: <Radio className="w-12 h-12 text-accent-purple" />,
         pattern: "bg-[radial-gradient(#a855f7_1px,transparent_1px)] [background-size:16px_16px]",
         badge: "MVC App",
+      };
+    } else if (cleanTitle.includes("rentacar")) {
+      return {
+        gradient: "from-cyan-600/20 via-blue-600/10 to-transparent",
+        icon: <Car className="w-12 h-12 text-cyan-400" />,
+        pattern: "bg-[radial-gradient(#00f0ff_1px,transparent_1px)] [background-size:16px_16px]",
+        badge: "Web API",
+      };
+    } else if (cleanTitle.includes("devconnect")) {
+      return {
+        gradient: "from-blue-600/20 via-emerald-600/10 to-transparent",
+        icon: <MessageSquareCode className="w-12 h-12 text-emerald-400" />,
+        pattern: "bg-[radial-gradient(#10b981_1px,transparent_1px)] [background-size:16px_16px]",
+        badge: "WebSockets API",
+      };
+    } else if (cleanTitle.includes("taskflow")) {
+      return {
+        gradient: "from-amber-600/20 via-accent-purple/10 to-transparent",
+        icon: <ClipboardList className="w-12 h-12 text-amber-400" />,
+        pattern: "bg-[radial-gradient(#f59e0b_1px,transparent_1px)] [background-size:16px_16px]",
+        badge: "Enterprise API",
+      };
+    } else if (cleanTitle.includes("medicare")) {
+      return {
+        gradient: "from-red-600/20 via-pink-600/10 to-transparent",
+        icon: <CalendarClock className="w-12 h-12 text-rose-400" />,
+        pattern: "bg-[radial-gradient(#f43f5e_1px,transparent_1px)] [background-size:16px_16px]",
+        badge: "Web API",
+      };
+    } else if (cleanTitle.includes("eventhub")) {
+      return {
+        gradient: "from-accent-magenta/20 via-accent-purple/10 to-transparent",
+        icon: <Ticket className="w-12 h-12 text-accent-magenta" />,
+        pattern: "bg-[radial-gradient(#e879f9_1px,transparent_1px)] [background-size:16px_16px]",
+        badge: "Microservices",
       };
     } else {
       return {

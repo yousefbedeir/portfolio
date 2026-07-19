@@ -93,7 +93,7 @@ export default function Hero() {
   const name = portfolioData.personal.name;
   const nameLetters = name.split("").map((ch, i) => ({ ch, i }));
 
-  const { count: projCount, ref: projRef } = useCounter(4);
+  const { count: projCount, ref: projRef } = useCounter(8);
   const { count: techCount, ref: techRef } = useCounter(20);
   const { count: yearCount, ref: yearRef } = useCounter(1);
 
@@ -294,7 +294,7 @@ export default function Hero() {
             </div>
 
             {/* Floating badges */}
-            <FloatingBadge icon={<Code2 className="w-3.5 h-3.5 text-accent-blue mr-1" />}  label="Software Dev"    delay={0.8} top="-10%" left="50%" />
+            <FloatingBadge icon={<Code2 className="w-3.5 h-3.5 text-accent-blue mr-1" />}  label="Software Developer"    delay={0.8} top="-10%" left="50%" />
             <FloatingBadge icon={<Database className="w-3.5 h-3.5 text-accent-cyan mr-1" />} label="SQL Server"  delay={1.0} top="35%"  right="-18%" />
             <FloatingBadge icon={<Globe className="w-3.5 h-3.5 text-accent-purple mr-1" />}  label="REST API"    delay={1.2} bottom="5%" right="-12%" />
             <FloatingBadge icon={<Cpu className="w-3.5 h-3.5 text-accent-magenta mr-1" />}   label="C# / .NET" delay={1.4} bottom="12%" left="-18%" />
